@@ -1,0 +1,1 @@
+This is the center of all commentary on the text of _Quest_, a human game designed to emulate Epic Poetry. The commentary will include meta-analysis and occasional advice as well as documentation of decisions encoded within the text of the rules.
